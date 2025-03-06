@@ -1,0 +1,175 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+
+.div1 h1 {
+    color: white;
+    font-size: 90px;
+    position: absolute;
+    top: 77px;
+    left: 290px;
+    text-align: left;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+}
+
+.div1 p {
+    left: 298px;
+    font-size: 17px;
+    position: absolute;
+    top: 320px;
+    text-align: left;
+    color: #ffffff;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.8);
+}
+
+
+.box {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.box h2 {
+    font-size: 24px;
+    position: absolute;
+    top: 140px;
+    left: 1060px;
+    width: 450px;
+}
+
+.box p {
+    position: absolute;
+    top: 190px;
+    left: 1185px;
+    width: 450px;
+    font-size: 12px;
+    text-align: left;
+}
+
+/* Quadrado vermelho */
+.box1 {
+    position: absolute;
+    border: 2px solid #ff0000;
+    ;
+    width: 350px;
+    height: 190px;
+    top: 260px;
+    left: 1197px;
+    border-radius: 10px;
+    background-color: rgba(255, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.drop-area {
+    p {
+        position: absolute;
+        top: 60px;
+    }
+
+    h3 {
+        position: absolute;
+        top: 30px;
+    }
+
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#arq {
+    position: absolute;
+    top: 130px;
+
+    width: 170px;
+    height: 40px;
+    border-radius: 15px;
+    font-size: 16px;
+    background-color: #ff0000;
+    color: #ffffff;
+    cursor: pointer;
+    border: none;
+}
+
+.div4 button {
+    position: absolute;
+    top: 500px;
+    left: 1165px;
+    width: 200px;
+    height: 60px;
+    border-radius: 10px;
+    font-size: 17px;
+    background-color: #dbdbdb;
+    cursor: pointer;
+}
+
+.div4 button:hover {
+    background-color: #c4c4c4;
+}
+
+
+.div5 button {
+    position: absolute;
+    top: 500px;
+    left: 1385px;
+    width: 200px;
+    height: 60px;
+    border-radius: 10px;
+    font-size: 17px;
+    background-color: #ff2205;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.div5 button:hover {
+    background-color: #d91900;
+}
+
+
+.div7 img {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    z-index: -2;
+    width: 100vw;
+    height: 100vh;
+}
+
+.div8 img {
+    position: absolute;
+    top: 130px;
+    left: 1150px;
+    z-index: -1;
+    width: 450px;
+    height: 450px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7);
+}
+
+.thumbnail-preview {
+    position: absolute;
+    top: 440px; /* Ajuste conforme necessário */
+    left: 640px;
+    transform: translateX(-50%);
+    width: 640px; /* Tamanho maior */
+    height: 360px;
+    display: none; /* Inicialmente oculta */
+}
+
+.thumbnail-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 10px;
+    
+}
