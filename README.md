@@ -1,5 +1,7 @@
 # Thumbnail Preview
 
+🔗 **Ver online:** [thumb-js-pronto.vercel.app](https://thumb-js-pronto.vercel.app)
+
 Pré-visualizador de thumbnails: você envia uma imagem e vê na hora como ela fica como capa de vídeo, antes de publicar.
 
 ## Funcionalidades
